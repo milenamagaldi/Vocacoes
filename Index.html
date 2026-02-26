@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Vocacional - Diocese de Nova Iguaçu</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+        <div class="container">
+            <div class="cabecalho__logo">
+                <img src="imagens/logo-diocese.png" alt="Diocese de Nova Iguaçu" class="cabecalho__imagem">
+                <h1 class="cabecalho__titulo">Vocações</h1>
+            </div>
+            
+            <nav class="navegacao">
+                <ul class="navegacao__lista">
+                    <li class="navegacao__item"><a href="#inicio" class="navegacao__link">Início</a></li>
+                    <li class="navegacao__item"><a href="#sobre" class="navegacao__link">Sobre</a></li>
+                    <li class="navegacao__item"><a href="#vocacoes" class="navegacao__link">Vocações</a></li>
+                    <li class="navegacao__item"><a href="#contato" class="navegacao__link">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        <!-- SEÇÃO INICIAL -->
+        <section id="inicio" class="hero">
+            <div class="container">
+                <h2 class="hero__titulo">Descubra Sua Vocação</h2>
+                <p class="hero__texto">Deus tem um plano especial para cada um de nós. Descubra qual é o seu chamado na Diocese de Nova Iguaçu!</p>
+                <a href="#vocacoes" class="btn btn--primario btn--grande">Conhecer as Vocações</a>
+            </div>
+        </section>
+
+        <!-- SEÇÃO SOBRE -->
+        <section id="sobre" class="sobre">
+            <div class="container">
+                <h2 class="section__titulo">O que é Vocação?</h2>
+                <div class="sobre__conteudo">
+                    <div class="sobre__texto">
+                        <p class="sobre__paragrafo">Vocaçāo é o chamado de Deus para cada pessoa seguir um caminho específico de santidade e serviço. É um convite pessoal que Deus nos faz para realizarmos nossa missão no mundo.</p>
+                        <p class="sobre__paragrafo">Na Diocese de Nova Iguaçu, acompanhamos jovens e adultos no discernimento de sua vocação específica na Igreja, seja para a vida sacerdotal, religiosa ou leiga.</p>
+                        <div class="sobre__destaque">
+                            <h3 class="sobre__destaque-titulo">"Vinde e segui-me" (Mc 10,21)</h3>
+                            <p class="sobre__destaque-texto">Jesus continua chamando discípulos hoje. Você pode ser um deles!</p>
+                        </div>
+                    </div>
+                    <div class="sobre__imagem">
+                        <img src="IMAGENS/voc-banner.jpg" alt="Igreja" class="sobre__img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO VOCAÇÕES -->
+        <section id="vocacoes" class="vocacoes">
+            <div class="container">
+                <h2 class="section__titulo">Nossas Vocações</h2>
+                <p class="section__subtitulo">Conheça os diferentes caminhos de serviço a Deus e à Igreja em nossa diocese</p>
+                
+                <div class="grid-cards">
+                    <!-- SACERDÓCIO -->
+                    <article>
+                        
+                        <img src="IMAGENS/sacerdotal.jpg" alt="Sacerdócio" class="card__imagem">
+                        <div class="card__conteudo">
+                            <h3 class="card__titulo">Sacerdócio</h3>
+                            <p class="card__texto">Ser padre: servir a comunidade através dos sacramentos, pregação e orientação espiritual. O sacerdote age na pessoa de Cristo.</p>
+                            <div class="card__detalhes">
+                                <h4 class="card__detalhes-titulo">Formação:</h4>
+                                <ul class="card__lista">
+                                    <li>Pré-seminário (1-2 anos)</li>
+                                    <li>Filosofia (2 anos)</li>
+                                    <li>Teologia (4 anos)</li>
+                                </ul>
+                            </div>
+                            <a href="sacerdocio.html" class="btn btn--primario card__botao">Quero Saber Mais</a>
+                        </div>
+                    </article>
+
+                    <!-- VIDA RELIGIOSA FEMININA -->
+                    <article class="card">
+                        <img src="IMAGENS/religiosa.jpg" alt="Vida Religiosa" class="card__imagem">
+                        <div class="card__conteudo">
+                            <h3 class="card__titulo">Vida Religiosa Feminina</h3>
+                            <p class="card__texto">Irmãs consagradas que vivem em comunidade seguindo os conselhos evangélicos de pobreza, castidade e obediência.</p>
+                            <div class="card__detalhes">
+                                <h4 class="card__detalhes-titulo">Comunidades em NI:</h4>
+                                <ul class="card__lista">
+                                    <li>Clarissas</li>
+                                    <li>Semente do Verbo</li>
+                                    <li>Arca de Maria</li>
+                                </ul>
+                            </div>
+                            <a href="religiosa.html" class="btn btn--primario card__botao">Quero saber mais</a>
+                        </div>
+                    </article>
+
+                    <!-- VIDA RELIGIOSA MASCULINA -->
+                    <article class="card">
+                        <img src="imagens/frades.jfif" alt="Vida Religiosa Masculina" class="card__imagem">
+                        <div class="card__conteudo">
+                            <h3 class="card__titulo">Vida Religiosa Masculina</h3>
+                            <p class="card__texto">Frades e religiosos que se dedicam à vida comunitária e diversas formas de apostolado e missão.</p>
+                            <div class="card__detalhes">
+                                <h4 class="card__detalhes-titulo">Comunidades em NI:</h4>
+                                <ul class="card__lista">
+                                    <li>Frades de Emaús (Centro)</li>
+                                    <li>Ordem dos Franciscanos Menores(OFM)</li>
+                                </ul>
+                            </div>
+                            <a href="religioso.html" class="btn btn--primario card__botao">Quero saber mais</a>
+                        </div>
+                    </article>
+
+                    <!-- VIDA LEIGA -->
+                    <article class="card">
+                        <img src="imagens/laical.jpg" alt="Vida Leiga" class="card__imagem">
+                        <div class="card__conteudo">
+                            <h3 class="card__titulo">Vida Leiga</h3>
+                            <p class="card__texto">Santificar o mundo a partir da família, trabalho e engajamento social. Ser sal da terra e luz do mundo.</p>
+                            <div class="card__detalhes">
+                                <h4 class="card__detalhes-titulo">Formas de atuação:</h4>
+                                <ul class="card__lista">
+                                    <li>Vida familiar</li>
+                                    <li>Profissão cristã</li>
+                                    <li>Engajamento pastoral</li>
+                                </ul>
+                            </div>
+                            <a href="#contato" class="btn btn--primario card__botao">Quero saber mais</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO PROCESSO VOCACIONAL -->
+        <section class="processo">
+            <div class="container">
+                <h2 class="section__titulo">Como Descobrir Minha Vocação?</h2>
+                <p class="section__subtitulo">Passos práticos para o discernimento vocacional</p>
+                
+                <div class="passos">
+                    <div class="passo">
+                        <div class="passo__numero">1</div>
+                        <div class="passo__conteudo">
+                            <h3 class="passo__titulo">Oração</h3>
+                            <p class="passo__texto">Estabeleça um diálogo constante com Deus através da oração pessoal e participação na Eucaristia.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="passo">
+                        <div class="passo__numero">2</div>
+                        <div class="passo__conteudo">
+                            <h3 class="passo__titulo">Aconselhamento</h3>
+                            <p class="passo__texto">Busque orientação com um sacerdote ou diretor espiritual experiente.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="passo">
+                        <div class="passo__numero">3</div>
+                        <div class="passo__conteudo">
+                            <h3 class="passo__titulo">Formação</h3>
+                            <p class="passo__texto">Participe de grupos de jovens, encontros vocacionais e retiros espirituais.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="passo">
+                        <div class="passo__numero">4</div>
+                        <div class="passo__conteudo">
+                            <h3 class="passo__titulo">Experiência</h3>
+                            <p class="passo__texto">Vivencie diferentes realidades e observe onde sente paz e realização.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="processo__destaque">
+                    <h3 class="processo__destaque-titulo">Próximos Eventos Vocacionais</h3>
+                    <div class="eventos">
+                        <div class="evento">
+                            <div class="evento__data">25/Out</div>
+                            <div class="evento__info">
+                                <h4 class="evento__titulo">Encontro Vocacional</h4>
+                                <p class="evento__local">Seminário Diocesano</p>
+                            </div>
+                        </div>
+                        <div class="evento">
+                            <div class="evento__data">01/Nov</div>
+                            <div class="evento__info">
+                                <h4 class="evento__titulo">Visita às Clarissas</h4>
+                                <p class="evento__local">Mosteiro</p>
+                            </div>
+                        </div>
+                        <div class="evento">
+                            <div class="evento__data">15/Nov</div>
+                            <div class="evento__info">
+                                <h4 class="evento__titulo">Retiro com Frades</h4>
+                                <p class="evento__local">Casa de Emaús</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape__conteudo">
+                <div class="rodape__info">
+                    <h3 class="rodape__titulo">Site Vocacional</h3>
+                    <p class="rodape__texto">Diocese de Nova Iguaçu</p>
+                    <p class="rodape__texto">Ajudando você a descobrir seu chamado desde 1980</p>
+                </div>
+                
+                <div class="rodape__links">
+                    <h4 class="rodape__subtitulo">Navegação</h4>
+                    <ul class="rodape__lista">
+                        <li><a href="#inicio" class="rodape__link">Início</a></li>
+                        <li><a href="#sobre" class="rodape__link">Sobre</a></li>
+                        <li><a href="#vocacoes" class="rodape__link">Vocações</a></li>
+                        <li><a href="#contato" class="rodape__link">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div class="rodape__contato">
+                    <h4 class="rodape__subtitulo">Contato Rápido</h4>
+                    <p class="rodape__texto">📞 (21) 2667-1234</p>
+                    <p class="rodape__texto">📧 vocacional@dioceseni.org.br</p>
+                    <p class="rodape__texto">📍 Centro, Nova Iguaçu - RJ</p>
+                </div>
+            </div>
+            
+            <div class="rodape__copyright">
+                <p>&copy; 2025 Diocese de Nova Iguaçu - Setor Vocacional. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,1328 @@
+/* ===== VARIÁVEIS ===== */
+:root {
+    --marrom-escuro: #8B4513;
+    --marrom-claro: #D2691E;
+    --dourado: #F4A460;
+    --creme: #FFF8DC;
+    --branco: #FFFFFF;
+    --preto: #333333;
+    --cinza: #666666;
+    --cinza-claro: #f5f5f5;
+}
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--preto);
+    background-color: var(--branco);
+}
+
+/* ===== COMPONENTES REUTILIZÁVEIS ===== */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* ===== BOTÕES ===== */
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 600;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    line-height: 1;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn--primario {
+    background-color: var(--marrom-claro);
+    color: var(--branco);
+}
+
+.btn--primario:hover {
+    background-color: var(--dourado);
+}
+
+.btn--secundario {
+    background-color: transparent;
+    color: var(--marrom-claro);
+    border: 2px solid var(--marrom-claro);
+}
+
+.btn--secundario:hover {
+    background-color: var(--marrom-claro);
+    color: var(--branco);
+}
+
+.btn--grande {
+    padding: 16px 40px;
+    font-size: 1.1rem;
+}
+
+.btn--pequeno {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+}
+
+/* ===== CABEÇALHO ===== */
+.cabecalho {
+    background-color: var(--marrom-escuro);
+    color: var(--branco);
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.cabecalho .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cabecalho__logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cabecalho__imagem {
+    height: 50px;
+}
+
+.cabecalho__titulo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+/* ===== NAVEGAÇÃO ===== */
+.navegacao__lista {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.navegacao__link {
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navegacao__link:hover {
+    color: var(--dourado);
+}
+
+/* ===== HERO ===== */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('../IMAGENS/vocacao-banner.png');
+    background-size: cover;
+    background-position: center;
+    color: var(--branco);
+    text-align: center;
+    padding: 150px 0;
+    margin-top: 70px;
+}
+
+.hero__titulo {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.hero__texto {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ===== SEÇÕES ===== */
+section {
+    padding: 80px 0;
+}
+
+.section__titulo {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--marrom-escuro);
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.section__subtitulo {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--cinza);
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ===== SOBRE ===== */
+.sobre {
+    background-color: var(--cinza-claro);
+}
+
+.sobre__conteudo {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.sobre__texto {
+    flex: 1;
+}
+
+.sobre__paragrafo {
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.sobre__destaque {
+    background: var(--branco);
+    padding: 2rem;
+    border-radius: 10px;
+    margin-top: 2rem;
+    border-left: 4px solid var(--dourado);
+}
+
+.sobre__destaque-titulo {
+    color: var(--marrom-escuro);
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+.sobre__destaque-texto {
+    color: var(--cinza);
+    line-height: 1.6;
+}
+
+.sobre__imagem {
+    flex: 1;
+}
+
+.sobre__img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* ===== GRID DE CARDS ===== */
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: var(--branco);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.card__badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: var(--dourado);
+    color: var(--branco);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.card__imagem {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card__conteudo {
+    padding: 1.5rem;
+}
+
+.card__titulo {
+    color: var(--marrom-escuro);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.card__texto {
+    color: var(--cinza);
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.card__detalhes {
+    margin-bottom: 1.5rem;
+}
+
+.card__detalhes-titulo {
+    color: var(--marrom-claro);
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.card__lista {
+    list-style: none;
+    padding-left: 0;
+}
+
+.card__lista li {
+    padding: 0.3rem 0;
+    padding-left: 1.2rem;
+    position: relative;
+    font-size: 0.9rem;
+}
+
+.card__lista li::before {
+    content: "•";
+    color: var(--dourado);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.card__botao {
+    width: 100%;
+}
+
+/* ===== PROCESSO VOCACIONAL ===== */
+.processo {
+    background: linear-gradient(135deg, var(--creme), var(--branco));
+}
+
+.passos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.passo {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+
+.passo__numero {
+    background: var(--marrom-claro);
+    color: var(--branco);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.passo__conteudo {
+    flex: 1;
+}
+
+.passo__titulo {
+    color: var(--marrom-escuro);
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.passo__texto {
+    color: var(--cinza);
+    line-height: 1.5;
+}
+
+.processo__destaque {
+    background: var(--branco);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.processo__destaque-titulo {
+    color: var(--marrom-escuro);
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-size: 1.3rem;
+}
+
+.eventos {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.evento {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: var(--cinza-claro);
+    border-radius: 8px;
+}
+
+.evento__data {
+    background: var(--marrom-escuro);
+    color: var(--branco);
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+    min-width: 70px;
+    text-align: center;
+}
+
+.evento__info {
+    flex: 1;
+}
+
+.evento__titulo {
+    color: var(--marrom-escuro);
+    margin-bottom: 0.3rem;
+    font-size: 1rem;
+}
+
+.evento__local {
+    color: var(--cinza);
+    font-size: 0.9rem;
+}
+
+/* ===== RODAPÉ ===== */
+.rodape {
+    background-color: var(--marrom-escuro);
+    color: var(--branco);
+    padding: 3rem 0 1rem;
+}
+
+.rodape__conteudo {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+
+.rodape__titulo {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.rodape__texto {
+    margin-bottom: 0.5rem;
+    opacity: 0.9;
+}
+
+.rodape__subtitulo {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: var(--dourado);
+}
+
+.rodape__lista {
+    list-style: none;
+}
+
+.rodape__lista li {
+    margin-bottom: 0.5rem;
+}
+
+.rodape__link {
+    color: var(--branco);
+    text-decoration: none;
+    opacity: 0.9;
+    transition: opacity 0.3s ease;
+}
+
+.rodape__link:hover {
+    opacity: 1;
+    color: var(--dourado);
+}
+
+.rodape__copyright {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    opacity: 0.7;
+}
+
+
+/* ===== HERO SACERDOTAL ===== */
+.hero-sacerdotal {
+    background: linear-gradient(rgba(139, 69, 19, 0.8), rgba(226, 171, 120, 0.9)), 
+                url('../IMAGENS/sacerdotes2.jpg');
+    background-size: cover;
+    background-position: center;
+    color: var(--branco);
+    text-align: center;
+    padding: 180px 0 120px;
+    margin-top: 45px;
+}
+
+.hero-sacerdotal__titulo {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-sacerdotal__texto {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+.hero-sacerdotal__subtitulo {
+    font-size: 1.2rem;
+    margin-bottom: 3rem;
+    opacity: 0.8;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-sacerdotal__botoes {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ===== SEÇÃO CHAMADO ===== */
+.chamado {
+    background: var(--cinza-claro);
+    padding: 100px 0;
+}
+
+.chamado__grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+.sinais-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.sinal {
+    background: var(--branco);
+    padding: 2rem 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.sinal:hover {
+    transform: translateY(-5px);
+}
+
+.sinal__icone {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.sinal__titulo {
+    color: var(--marrom-escuro);
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.sinal__texto {
+    color: var(--cinza);
+    line-height: 1.5;
+}
+
+.perguntas {
+    background: var(--branco);
+    padding: 2rem;
+    border-radius: 10px;
+    margin-top: 2rem;
+    border-left: 4px solid var(--dourado);
+}
+
+.perguntas__titulo {
+    color: var(--marrom-escuro);
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+}
+
+.perguntas__lista {
+    list-style: none;
+}
+
+.perguntas__item {
+    padding: 0.8rem 0;
+    padding-left: 2rem;
+    position: relative;
+    font-size: 1.1rem;
+    border-bottom: 1px solid #eee;
+}
+
+.perguntas__item:last-child {
+    border-bottom: none;
+}
+
+.perguntas__item::before {
+    content: "❓";
+    position: absolute;
+    left: 0;
+    color: var(--marrom-claro);
+}
+
+.destaque-biblia {
+    background: linear-gradient(135deg, var(--marrom-escuro), var(--marrom-claro));
+    color: var(--branco);
+    padding: 2rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.destaque-biblia__titulo {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.destaque-biblia__texto {
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.card-oracao {
+    background: var(--creme);
+    padding: 2rem;
+    border-radius: 10px;
+    border: 1px solid var(--dourado);
+}
+
+.card-oracao__titulo {
+    color: var(--marrom-escuro);
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.card-oracao__texto {
+    color: var(--cinza);
+    line-height: 1.6;
+    font-style: italic;
+}
+
+/* ===== SEÇÃO FORMAÇÃO ===== */
+.formacao {
+    padding: 100px 0;
+}
+
+.timeline-formacao {
+    margin: 3rem 0;
+}
+
+.etapa-formacao {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    padding-bottom: 3rem;
+    border-bottom: 2px dashed var(--dourado);
+}
+
+.etapa-formacao:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.etapa-formacao__tempo {
+    background: var(--marrom-claro);
+    color: var(--branco);
+    padding: 1rem 1.5rem;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    min-width: 120px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.etapa-formacao__conteudo {
+    flex: 1;
+}
+
+.etapa-formacao__titulo {
+    color: var(--marrom-escuro);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.etapa-formacao__texto {
+    color: var(--cinza);
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.etapa-formacao__lista {
+    list-style: none;
+    padding-left: 0;
+}
+
+.etapa-formacao__lista li {
+    padding: 0.5rem 0;
+    padding-left: 2rem;
+    position: relative;
+}
+
+.etapa-formacao__lista li::before {
+    content: "✓";
+    color: var(--marrom-claro);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    font-size: 1.2rem;
+}
+
+.pilares-formacao {
+    margin-top: 4rem;
+}
+
+.pilares-formacao__titulo {
+    text-align: center;
+    color: var(--marrom-escuro);
+    margin-bottom: 3rem;
+    font-size: 2rem;
+}
+
+.pilares-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.pilar {
+    background: var(--branco);
+    padding: 2.5rem 2rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-top: 5px solid var(--dourado);
+    transition: transform 0.3s ease;
+}
+
+.pilar:hover {
+    transform: translateY(-10px);
+}
+
+.pilar__icone {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.pilar__titulo {
+    color: var(--marrom-escuro);
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.pilar__texto {
+    color: var(--cinza);
+    line-height: 1.6;
+}
+
+/* ===== SEÇÃO SEMINÁRIO ===== */
+.seminario {
+    background: var(--cinza-claro);
+    padding: 100px 0;
+}
+
+.seminario__grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+.vida-seminaristica {
+    background: var(--branco);
+    padding: 2rem;
+    border-radius: 10px;
+    margin-top: 2rem;
+}
+
+.vida-seminaristica__titulo {
+    color: var(--marrom-escuro);
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+}
+
+.rotina {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.rotina__item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem;
+    background: var(--creme);
+    border-radius: 8px;
+}
+
+.rotina__hora {
+    background: var(--marrom-claro);
+    color: var(--branco);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+    min-width: 80px;
+    text-align: center;
+}
+
+.rotina__atividade {
+    color: var(--marrom-escuro);
+    font-weight: 500;
+}
+
+.visita-card {
+    background: var(--branco);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    border: 2px solid var(--dourado);
+}
+
+.visita-card__titulo {
+    color: var(--marrom-escuro);
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.visita-card__texto {
+    color: var(--cinza);
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.visita-card__info {
+    text-align: left;
+    margin-bottom: 2rem;
+    background: var(--creme);
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.visita-card__info p {
+    margin-bottom: 0.5rem;
+}
+
+.visita-card__info p:last-child {
+    margin-bottom: 0;
+}
+
+/* ===== SEÇÃO TESTEMUNHOS ===== */
+.testemunhos {
+    padding: 100px 0;
+}
+
+.testemunhos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.testemunho-card {
+    background: var(--branco);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.testemunho-card:hover {
+    transform: translateY(-10px);
+}
+
+.testemunho-card__imagem {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.testemunho-card__conteudo {
+    padding: 2rem;
+}
+
+.testemunho-card__titulo {
+    color: var(--marrom-escuro)
+}
+
+/* ===== HERO VIDA RELIGIOSA ===== */
+.hero-religiosa {
+    background: linear-gradient(rgba(139, 69, 19, 0.8), rgba(226, 171, 120, 0.9)), 
+                url('../IMAGENS/religiosa.jpg');
+    background-size: cover;
+    background-position: center;
+    color: var(--branco);
+    text-align: center;
+    padding: 180px 0 120px;
+    margin-top: 50px;
+}
+
+.hero-religiosa__titulo {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-religiosa__texto {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+.hero-religiosa__subtitulo {
+    font-size: 1.2rem;
+    margin-bottom: 3rem;
+    opacity: 0.8;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-religiosa__botoes {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ===== COMUNIDADES ===== */
+.comunidades {
+    background: var(--cinza-claro);
+    padding: 100px 0;
+}
+
+.comunidades-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.comunidade-card {
+    background: var(--branco);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    position: relative;
+}
+
+.comunidade-card:hover {
+    transform: translateY(-10px);
+}
+
+.comunidade-card__imagem {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.comunidade-card__conteudo {
+    padding: 2rem;
+}
+
+.comunidade-card__titulo {
+    color: var(--marrom-escuro);
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.comunidade-card__subtitulo {
+    color: var(--marrom-claro);
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.comunidade-card__texto {
+    color: var(--cinza);
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.comunidade-card__detalhes {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+    background: var(--creme);
+    border-radius: 10px;
+}
+
+.comunidade-card__info h4 {
+    color: var(--marrom-escuro);
+    margin-bottom: 0.3rem;
+    font-size: 0.9rem;
+}
+
+.comunidade-card__info p {
+    color: var(--cinza);
+    font-size: 0.9rem;
+}
+
+.comunidade-card__atividades {
+    border-top: 1px solid #eee;
+    padding-top: 1.5rem;
+}
+
+.comunidade-card__atividades h4 {
+    color: var(--marrom-escuro);
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.comunidade-card__atividades ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.comunidade-card__atividades li {
+    padding: 0.3rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    font-size: 0.9rem;
+    color: var(--cinza);
+}
+
+.comunidade-card__atividades li::before {
+    content: "•";
+    color: var(--dourado);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* ===== MAPA DE COMUNIDADES ===== */
+.mapa-comunidades {
+    background: var(--branco);
+    padding: 3rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.mapa-comunidades__titulo {
+    color: var(--marrom-escuro);
+    margin-bottom: 2rem;
+    text-align: center;
+    font-size: 1.8rem;
+}
+
+.mapa-comunidades__conteudo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.localizacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.localizacao {
+    padding: 1.5rem;
+    background: var(--creme);
+    border-radius: 10px;
+    border-left: 4px solid var(--dourado);
+}
+
+.localizacao h4 {
+    color: var(--marrom-escuro);
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.localizacao p {
+    color: var(--cinza);
+    font-size: 0.9rem;
+}
+
+.mapa-info {
+    background: linear-gradient(135deg, var(--marrom-claro), var(--dourado));
+    color: var(--branco);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.mapa-info p {
+    margin-bottom: 1rem;
+}
+
+.mapa-info p:last-child {
+    margin-bottom: 0;
+    opacity: 0.9;
+}
+
+/* ===== SEÇÃO VOTOS ===== */
+.votos {
+    padding: 100px 0;
+    background: linear-gradient(135deg, var(--creme), var(--branco));
+}
+
+.votos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.voto-card {
+    background: var(--branco);
+    padding: 3rem 2rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    border-top: 5px solid var(--dourado);
+}
+
+.voto-card:hover {
+    transform: translateY(-10px);
+}
+
+.voto-card__icone {
+    font-size: 4rem;
+    margin-bottom: 1.5rem;
+}
+
+.voto-card__titulo {
+    color: var(--marrom-escuro);
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.voto-card__texto {
+    color: var(--cinza);
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+.voto-card__versiculo {
+    background: var(--creme);
+    padding: 1.5rem;
+    border-radius: 10px;
+    font-style: italic;
+    color: var(--marrom-claro);
+    line-height: 1.5;
+    border-left: 3px solid var(--dourado);
+}
+
+/* ===== TESTEMUNHOS RELIGIOSOS ===== */
+.testemunhos-religiosos {
+    padding: 100px 0;
+    background: var(--cinza-claro);
+}
+
+.testemunhos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.testemunho-religioso {
+    background: var(--branco);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.testemunho-religioso:hover {
+    transform: translateY(-10px);
+}
+
+.testemunho-religioso__imagem {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.testemunho-religioso__conteudo {
+    padding: 2rem;
+}
+
+.testemunho-religioso__titulo {
+    color: var(--marrom-escuro);
+    margin-bottom: 0.5rem;
+    font-size: 1.3rem;
+}
+
+.testemunho-religioso__comunidade {
+    color: var(--marrom-claro);
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.testemunho-religioso__texto {
+    color: var(--cinza);
+    line-height: 1.6;
+    font-style: italic;
+}
+
+/* ===== CONTATO RELIGIOSO ===== */
+.contato-religioso {
+    padding: 100px 0;
+}
+
+.contato-religioso__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+}
+
+.orientadora-card {
+    background: var(--branco);
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    margin-bottom: 2rem;
+    border-left: 5px solid var(--dourado);
+}
+
+.orientadora-card__titulo {
+    color: var(--mar)
+}
+
+/* ===== HERO VIDA RELIGIOSA MASCULINA ===== */
+.hero-religioso {
+    background: linear-gradient(rgba(139, 69, 19, 0.8), rgba(56, 56, 56, 0.9)), 
+                url('../IMAGENS/frades2.jpg');
+    background-size: contain;
+    background-position: center;
+    color: var(--branco);
+    text-align: center;
+    padding: 100px;
+    margin-top: 50px;
+}
+
+.hero-religioso__titulo {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    margin-top: 60px;
+}
+
+.hero-religioso__texto {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+.hero-religioso__subtitulo {
+    font-size: 1.2rem;
+    margin-bottom: 3rem;
+    opacity: 0.8;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-religioso__botoes {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+    .cabecalho .container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .navegacao__lista {
+        gap: 1rem;
+    }
+    
+    .hero__titulo {
+        font-size: 2rem;
+    }
+    
+    .hero__texto {
+        font-size: 1.1rem;
+    }
+    
+    .sobre__conteudo {
+        flex-direction: column;
+    }
+    
+    .grid-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .contato__grid {
+        grid-template-columns: 1fr;
+    }   
+}
